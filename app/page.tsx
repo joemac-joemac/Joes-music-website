@@ -31,12 +31,12 @@ export default function Home() {
     <main className="min-h-screen bg-background">
       <Navigation />
       <Hero />
+      <UpcomingGigs />
+      <Gallery />
+      <Videos />
       <About />
       <Reviews />
       <FAQ />
-      <Videos />
-      <UpcomingGigs />
-      <Gallery />
       <Contact />
       <Footer />
     </main>
