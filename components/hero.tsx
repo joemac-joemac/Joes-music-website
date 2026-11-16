@@ -59,7 +59,7 @@ export function Hero() {
 
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-        <Link href="#about" className="hero-scroll-link text-foreground/50 hover:text-[var(--neon-pink)] transition-colors">
+        <Link href="#videos" className="hero-scroll-link text-foreground/50 hover:text-[var(--neon-pink)] transition-colors">
           <ChevronDown className="h-8 w-8" />
           <span className="sr-only">Scroll down</span>
         </Link>

@@ -20,10 +20,11 @@ export function Navigation() {
   }, [])
 
   const navLinks = [
-    { href: "#about", label: "About" },
     { href: "#videos", label: "Videos" },
     { href: "#shows", label: "Shows" },
     { href: "#gallery", label: "Gallery" },
+    { href: "#instagram", label: "Instagram" },
+    { href: "#about", label: "About" },
     { href: "#contact", label: "Contact" },
   ]
 
@@ -54,7 +55,7 @@ export function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-5 lg:gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.href}

@@ -7,10 +7,11 @@ export function Footer() {
   const currentYear = new Date().getFullYear()
 
   const navLinks = [
-    { href: "#about", label: "About" },
     { href: "#videos", label: "Videos" },
     { href: "#shows", label: "Shows" },
     { href: "#gallery", label: "Gallery" },
+    { href: "#instagram", label: "Instagram" },
+    { href: "#about", label: "About" },
     { href: "#contact", label: "Contact" },
   ]
 
